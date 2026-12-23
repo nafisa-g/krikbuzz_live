@@ -170,5 +170,5 @@ _Keep this honest and up to date; the walkthrough starts from it._
 
 | Date | Tool | What it was used for | What I changed or checked myself |
 | --- | --- | --- | --- |
-| 21 Dec | Claude | First version of the server, client, tests and these docs | _fill in_ |
+| 21 Dec | Claude | First version of the server, client, tests and these docs | Set up the Groq key and MongoDB Atlas in .env, ran the app locally and tested it, created the GitHub repo |
 | 22 Dec | Claude | Step-by-step guidance for changing the database password | Changed the MongoDB Atlas database user password, updated .env and ran the app locally to check it starts |
