@@ -169,8 +169,9 @@ One web service runs everything (page, API, WebSocket), so there is no CORS setu
 _Keep this honest and up to date; the walkthrough starts from it._
 
 | Date | Tool | What it was used for | What I changed or checked myself |
-| --- | --- | --- | --- |
-| 21 Dec | Claude | First version of the server, client, tests and these docs | Set up the Groq key and MongoDB Atlas in .env, ran the app locally and tested it, created the GitHub repo |
-| 22 Dec | Claude | Step-by-step guidance for changing the database password | Changed the MongoDB Atlas database user password, updated .env and ran the app locally to check it starts |
+|---|---|---|---|
+| 21 Dec | Claude | First version of the server, client, tests and these docs | Set up the Groq key and MongoDB Atlas in `.env`, ran the app locally and tested it, created the GitHub repo |
+| 22 Dec | Claude | Step-by-step guidance for changing the database password | Changed the MongoDB Atlas database user password, updated `.env` and ran the app locally to check it starts |
 | 23 Dec | Claude | Guidance for filling in the 21 Dec entry of this log | Opened the project in VS Code, wrote the 21 Dec row and pushed the commit; no code changes |
 | 24 Dec | Claude | Checking what is still pending before the 27 Dec deadline (Render deploy) | Reviewed the README and updated this log; no code changes today |
+| 25 Dec | Claude / ChatGPT | Learning frontend concepts  | Studied frontend concepts, ; no project code changes |
